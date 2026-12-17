@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER WAVE BANNER (BLACK & LIME GREEN) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0A2F1D,100:00FF66&height=220&section=header&text=Angelo%20Ayton&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Security%20%26%20Open-Source%20Contributor%20%7C%20C%20%C2%B7%20eBPF%20%C2%B7%20Memory%20Safety%20%C2%B7%20AI%20Tooling&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0A2F1D,100:00FF66&height=220&section=header&text=Angelo%20Ayton&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Security%20%7C%20C%20%C2%B7%20eBPF%20%C2%B7%20Memory%20Safety%20%C2%B7%20AI%20Tooling&descAlignY=55&descSize=16" width="100%"/>
 
 <!-- DYNAMIC TYPING SUBTITLE (CYBER LIME) -->
 <a href="https://git.io/typing-svg">
